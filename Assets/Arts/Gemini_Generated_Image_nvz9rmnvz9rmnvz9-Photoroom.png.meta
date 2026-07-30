@@ -1,0 +1,407 @@
+fileFormatVersion: 2
+guid: 6a90e2b9ac4559647b94e86d34155ab9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8649435588100248975
+    second: Gemini_Generated_Image_nvz9rmnvz9rmnvz9-Photoroom_0
+  - first:
+      213: -6340209963777163455
+    second: Gemini_Generated_Image_nvz9rmnvz9rmnvz9-Photoroom_1
+  - first:
+      213: 4790319991360893097
+    second: Gemini_Generated_Image_nvz9rmnvz9rmnvz9-Photoroom_2
+  - first:
+      213: 4836394801613384067
+    second: Gemini_Generated_Image_nvz9rmnvz9rmnvz9-Photoroom_3
+  - first:
+      213: 3687790379083870562
+    second: Gemini_Generated_Image_nvz9rmnvz9rmnvz9-Photoroom_4
+  - first:
+      213: 9018165583593667479
+    second: Gemini_Generated_Image_nvz9rmnvz9rmnvz9-Photoroom_5
+  - first:
+      213: -8821349172095704077
+    second: Gemini_Generated_Image_nvz9rmnvz9rmnvz9-Photoroom_6
+  - first:
+      213: 3633974539293257821
+    second: Gemini_Generated_Image_nvz9rmnvz9rmnvz9-Photoroom_7
+  - first:
+      213: 2973052833621112281
+    second: Gemini_Generated_Image_nvz9rmnvz9rmnvz9-Photoroom_8
+  - first:
+      213: -6594007269137593741
+    second: Gemini_Generated_Image_nvz9rmnvz9rmnvz9-Photoroom_9
+  - first:
+      213: -5457010235167345370
+    second: Gemini_Generated_Image_nvz9rmnvz9rmnvz9-Photoroom_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Kiraz
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 231
+        height: 223
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85565837d7f80870800000000000000
+      internalID: 8649435588100248975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xC7ilek"
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 10
+        width: 141
+        height: 199
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f7bab31ac0308a0800000000000000
+      internalID: -6340209963777163455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xDCz\xFCm"
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 10
+        width: 151
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a0b485e6a2aa7240800000000000000
+      internalID: 4790319991360893097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Limon
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 9
+        width: 154
+        height: 196
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38926bf92735e1340800000000000000
+      internalID: 4836394801613384067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portakal
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 5
+        width: 177
+        height: 210
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261b56f9fc9ad2330800000000000000
+      internalID: 3687790379083870562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elma
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 9
+        width: 170
+        height: 206
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79bf0c761d5f62d70800000000000000
+      internalID: 9018165583593667479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeftali"
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 8
+        width: 173
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3ac8d5aa5449580800000000000000
+      internalID: -8821349172095704077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ananas
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 8
+        width: 144
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50736107987e6230800000000000000
+      internalID: 3633974539293257821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kavun
+      rect:
+        serializedVersion: 2
+        x: 2022
+        y: 11
+        width: 170
+        height: 196
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ac5b443516d74a0800000000000000
+      internalID: -6594007269137593741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Karpuz
+      rect:
+        serializedVersion: 2
+        x: 2204
+        y: 0
+        width: 196
+        height: 223
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625fd258a1ec444b0800000000000000
+      internalID: -5457010235167345370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1b9f8088b89608a4d8bc588b6b9c179e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ananas: 3633974539293257821
+      Elma: 9018165583593667479
+      Gemini_Generated_Image_nvz9rmnvz9rmnvz9-Photoroom_8: 2973052833621112281
+      Karpuz: -5457010235167345370
+      Kavun: -6594007269137593741
+      Kiraz: 8649435588100248975
+      Limon: 4836394801613384067
+      Portakal: 3687790379083870562
+      "\xC7ilek": -6340209963777163455
+      "\xDCz\xFCm": 4790319991360893097
+      "\u015Eeftali": -8821349172095704077
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,261 @@
+fileFormatVersion: 2
+guid: 50447e131b402744fae49450b7756c21
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1431790314966798202
+    second: Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_0
+  - first:
+      213: -7108351379519614470
+    second: Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_1
+  - first:
+      213: -147716631122406301
+    second: Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_2
+  - first:
+      213: -8783933770826093214
+    second: Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_3
+  - first:
+      213: 6590886661729984993
+    second: Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_4
+  - first:
+      213: 8805680268521635395
+    second: Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_5
+  - first:
+      213: 5802180232901214416
+    second: Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_6
+  - first:
+      213: 5409529332671398187
+    second: Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_7
+  - first:
+      213: 5074652336686304721
+    second: Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_8
+  - first:
+      213: -5078183480455374658
+    second: Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_9
+  - first:
+      213: -5983310341663173448
+    second: Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_10
+  - first:
+      213: -7696700689101715706
+    second: Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_11
+  - first:
+      213: 4210078592377386504
+    second: Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Karpuz
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 117
+        width: 163
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4de38f1f207fca0800000000000000
+      internalID: -5983310341663173448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mango
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 84
+        width: 176
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607869b8083df2590800000000000000
+      internalID: -7696700689101715706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ejder Meyvesi
+      rect:
+        serializedVersion: 2
+        x: 2042
+        y: 81
+        width: 169
+        height: 261
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806712f7c243d6a30800000000000000
+      internalID: 4210078592377386504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 38f5b1d91660b0f49b4c06432b99df04
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ejder Meyvesi: 4210078592377386504
+      Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_0: 1431790314966798202
+      Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_1: -7108351379519614470
+      Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_2: -147716631122406301
+      Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_3: -8783933770826093214
+      Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_4: 6590886661729984993
+      Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_5: 8805680268521635395
+      Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_6: 5802180232901214416
+      Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_7: 5409529332671398187
+      Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_8: 5074652336686304721
+      Gemini_Generated_Image_7lgvtl7lgvtl7lgv-Photoroom_9: -5078183480455374658
+      Karpuz: -5983310341663173448
+      Mango: -7696700689101715706
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
